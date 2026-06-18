@@ -1,4 +1,4 @@
-
+HI all this a basic project on shell Programmig made using shell script fundamentals
 ## Technologies Used
 
 - **Bash**: Core game logic
